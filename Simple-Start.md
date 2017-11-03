@@ -1,7 +1,3 @@
-# Welcome to Trevel!!
-Trevel the smartest provably fair bot for [Freebitco.in](http://freebitco.in/?r=856671) in this document you will learn how to use Trevel, how to train networks, save trained networks and load a saved network.
-
-# Simple Start
 1. Open [Freebitco.in](http://freebitco.in/?r=856671)
 2. Navigate to MULTIPLY BTC
 3. Open DevTools in your browser (F12-Chrome)
