@@ -6,6 +6,7 @@
 **setting up Trevel for live betting**
 
 In Trevel there are many settings you can modify but we will start with the simplest that follow after 4 above
+
 **Basic Settings**
 
 ```js
